@@ -1,32 +1,32 @@
-# Automated Email Tracker for Urgent Messages
+# Automated Email Responder for Google Forms
 
 ## Overview
-This project automates the detection of urgent emails in Gmail using Zapier AI. It scans incoming emails for important keywords and triggers actions to ensure critical messages are not overlooked.
+This project automatically sends email responses to users after they submit a Google Form. The system is built using Zapier AI to improve communication efficiency and user experience.
 
 ## Problem Statement
-Important emails are often missed in high-volume inboxes, leading to delayed responses and missed deadlines.
+Manually replying to form submissions is repetitive and time-consuming, especially when handling large volumes of responses.
 
 ## Solution
-Using Zapier AI, the system automatically monitors incoming emails and identifies urgent messages based on predefined keywords such as "urgent" and "important".
+The automation triggers an email response immediately after a form submission, ensuring users receive instant confirmation without manual intervention.
 
 ## Tech Stack
 - Zapier AI
-- Gmail API
-- Email Automation
+- Google Forms
+- Gmail / Email Services
 
 ## Workflow
-1. New email arrives in Gmail
-2. Zapier scans the email content
-3. Keywords are detected using AI
-4. Automation is triggered (label, alert, or notification)
+1. User submits Google Form
+2. Zapier detects the submission
+3. Email content is generated dynamically
+4. Automated response is sent to the user
 
 ## Features
-- Keyword-based email detection
-- Real-time automation
-- Customizable alert system
-- No manual email monitoring required
+- Instant email responses
+- Personalized email templates
+- Seamless Google Forms integration
+- Fully automated workflow
 
 ## Impact
-- Prevented missed urgent emails
-- Improved response time
-- Increased productivity
+- Reduced manual workload
+- Faster user communication
+- Improved professionalism
